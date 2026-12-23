@@ -1,0 +1,123 @@
+{
+  "schema_version": "KALP-HPI-RESEARCH-SOURCES-1.0",
+  "module_id": "KALP-HPI-001",
+  "lifecycle": [
+    "DISCOVERED",
+    "EXTRACTED",
+    "INTERPRETED",
+    "REVIEWED",
+    "APPROVED",
+    "VERSIONED"
+  ],
+  "policy": [
+    "Record bibliographic metadata and exact edition/translation where available.",
+    "A discovered URL is a research lead, not a verified quotation or approved claim.",
+    "Preserve original-language terminology and translation lineage.",
+    "Separate primary text, scholarly interpretation and practical pedagogy.",
+    "Record disagreement and historical context; do not flatten traditions into a single method.",
+    "Do not reproduce copyrighted source passages beyond permitted quotation; store concise paraphrase and citation."
+  ],
+  "sources": [
+    {
+      "source_id": "HPI-SRC-NS-GRETIL-001",
+      "tradition": "NATYASHASTRA",
+      "kind": "PRIMARY_TEXT_EDITION",
+      "title": "Nāṭyaśāstra (Bharata) — GRETIL text",
+      "author": "Bharata (traditional attribution)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bharata-nATyazAstra-1-1618-303335-37.htm",
+      "language": "Sanskrit",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Digital text; establish edition, recension, chapter and translation before extracting claims."
+    },
+    {
+      "source_id": "HPI-SRC-RASA-LIDOVA-001",
+      "tradition": "RASA_THEORY",
+      "kind": "SCHOLARLY_ARTICLE",
+      "title": "Rasa in the Nāṭyaśāstra – Aesthetic and Ritual",
+      "author": "Natalia Lidova",
+      "url": "https://www.asiainstitutetorino.it/indologica/volumes/vol39/07_LIDOVA.pdf",
+      "language": "English",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Scholarly interpretation; do not treat as a substitute for primary-text analysis."
+    },
+    {
+      "source_id": "HPI-SRC-STAN-AP-001",
+      "tradition": "STANISLAVSKI",
+      "kind": "PEDAGOGICAL_TEXT",
+      "title": "An Actor Prepares",
+      "author": "Konstantin Stanislavski",
+      "url": "https://www.craftfilmschool.com/userfiles/files/An%20Actor%20Prepares.pdf",
+      "language": "English translation",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Verify edition and translation; distinguish fictional teaching narrative from later system summaries."
+    },
+    {
+      "source_id": "HPI-SRC-STRASBERG-001",
+      "tradition": "STRASBERG",
+      "kind": "INSTITUTIONAL_OVERVIEW",
+      "title": "What Is Method Acting?",
+      "author": "Lee Strasberg Theatre & Film Institute",
+      "url": "https://strasberg.edu/about/what-is-method-acting/",
+      "language": "English",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Institutional description; compare with primary teaching materials and critical scholarship."
+    },
+    {
+      "source_id": "HPI-SRC-BRECHT-001",
+      "tradition": "BRECHT",
+      "kind": "COLLECTED_THEATRE_WRITINGS",
+      "title": "Brecht on Theatre",
+      "author": "Bertolt Brecht",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.225314/2015.225314.Brecht-On_djvu.txt",
+      "language": "English translation",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Verify edition, translator and context before attributing specific techniques."
+    },
+    {
+      "source_id": "HPI-SRC-FILM-ACTING-KUHN-001",
+      "tradition": "SCREEN_AND_STAGE",
+      "kind": "ACADEMIC_THESIS",
+      "title": "Acting in Film and Theatre",
+      "author": "Esther Kuhn",
+      "url": "https://edoc.ub.uni-muenchen.de/37291/1/Kuhn_Esther.pdf",
+      "language": "English",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Academic thesis; assess methodology and scope before adopting conclusions."
+    },
+    {
+      "source_id": "HPI-SRC-FACE-ANIM-2025-001",
+      "tradition": "DIGITAL_HUMAN_PERFORMANCE",
+      "kind": "RESEARCH_PAPER",
+      "title": "Facial animation benchmark (2025)",
+      "author": "Haque, Pavlou and Yumak",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.70073",
+      "language": "English",
+      "status": "DISCOVERED",
+      "review_required": true,
+      "notes": "Technical evaluation evidence; metrics are not proof of emotional authenticity."
+    }
+  ],
+  "concept_guardrails": [
+    {
+      "term": "RASA",
+      "definition_status": "REQUIRES_SCHOLARLY_REVIEW",
+      "guardrail": "Aesthetic experience/theatrical relish; not a synonym for a character's momentary emotion."
+    },
+    {
+      "term": "BHAVA",
+      "definition_status": "REQUIRES_SCHOLARLY_REVIEW",
+      "guardrail": "A category within the dramatic-emotional framework; distinguish types and context rather than using a generic emotion tag."
+    },
+    {
+      "term": "ABHINAYA",
+      "definition_status": "REQUIRES_SCHOLARLY_REVIEW",
+      "guardrail": "A structured framework of communicating/representing meaning; preserve its distinct dimensions and textual context."
+    }
+  ]
+}
