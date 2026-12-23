@@ -1,0 +1,354 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kalp.local/schemas/hpi/performance-score-1.0.json",
+  "title": "KALP HPI Performance Score",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "score_id",
+    "scene_id",
+    "character_id",
+    "profile_id",
+    "domain",
+    "dramatic_intention",
+    "moments",
+    "continuity",
+    "governance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "KALP-HPI-PERFORMANCE-SCORE-1.0"
+    },
+    "score_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scene_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "character_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "domain": {
+      "enum": [
+        "THEATRE",
+        "CINEMA",
+        "BOTH"
+      ]
+    },
+    "dramatic_intention": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "objective",
+        "obstacle",
+        "playable_action"
+      ],
+      "properties": {
+        "objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "obstacle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "playable_action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tactic": {
+          "type": "string"
+        },
+        "subtext": {
+          "type": "string"
+        },
+        "audience_effect": {
+          "type": "string"
+        }
+      }
+    },
+    "moments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "moment_id",
+          "start_ms",
+          "end_ms",
+          "trigger",
+          "action",
+          "body",
+          "voice",
+          "listening",
+          "continuity"
+        ],
+        "properties": {
+          "moment_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_ms": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "transition_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "trigger": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "description"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "DIALOGUE",
+                  "ACTION",
+                  "SOUND",
+                  "MEMORY",
+                  "ENVIRONMENT",
+                  "OTHER_CHARACTER"
+                ]
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tactic": {
+            "type": "string"
+          },
+          "rasa_bhava": {
+            "type": "object",
+            "properties": {
+              "rasa_hypothesis": {
+                "type": "string"
+              },
+              "bhava_terms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "vibhava": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "anubhava": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "interpretation_note": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "body": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "posture",
+              "movement",
+              "gesture",
+              "eye_target",
+              "facial_actions"
+            ],
+            "properties": {
+              "posture": {
+                "type": "string"
+              },
+              "movement": {
+                "type": "string"
+              },
+              "gesture": {
+                "type": "string"
+              },
+              "eye_target": {
+                "type": "string"
+              },
+              "facial_actions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "spatial_position": {
+                "type": "string"
+              },
+              "breath": {
+                "type": "string"
+              }
+            }
+          },
+          "voice": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "delivery",
+              "pace",
+              "pitch",
+              "texture",
+              "breath",
+              "pauses_ms"
+            ],
+            "properties": {
+              "delivery": {
+                "type": "string"
+              },
+              "pace": {
+                "type": "string"
+              },
+              "pitch": {
+                "type": "string"
+              },
+              "texture": {
+                "type": "string"
+              },
+              "breath": {
+                "type": "string"
+              },
+              "pauses_ms": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "dialogue": {
+                "type": "string"
+              }
+            }
+          },
+          "listening": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "attention_target",
+              "response_cue"
+            ],
+            "properties": {
+              "attention_target": {
+                "type": "string"
+              },
+              "response_cue": {
+                "type": "string"
+              },
+              "interruption_rule": {
+                "type": "string"
+              }
+            }
+          },
+          "continuity": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "before_state",
+              "after_state"
+            ],
+            "properties": {
+              "before_state": {
+                "type": "string"
+              },
+              "after_state": {
+                "type": "string"
+              },
+              "prop_state": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "continuity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry_state",
+        "exit_state"
+      ],
+      "properties": {
+        "entry_state": {
+          "type": "string"
+        },
+        "exit_state": {
+          "type": "string"
+        },
+        "inherits_from": {
+          "type": "string"
+        }
+      }
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "status",
+        "source_ids",
+        "review_required"
+      ],
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "DRAFT",
+            "REVIEW",
+            "APPROVED",
+            "SUPERSEDED"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_required": {
+          "type": "boolean"
+        },
+        "reviewer": {
+          "type": "string"
+        },
+        "review_notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
