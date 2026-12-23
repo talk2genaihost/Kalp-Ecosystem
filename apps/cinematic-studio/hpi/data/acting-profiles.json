@@ -1,0 +1,133 @@
+{
+  "schema_version": "KALP-HPI-ACTING-PROFILES-1.0",
+  "module_id": "KALP-HPI-001",
+  "profile_policy": [
+    "Profiles are interpretive lenses, not actor identity labels.",
+    "Inspired profiles must not claim complete fidelity to a teacher or school.",
+    "Every hybrid must declare its component profiles and rationale.",
+    "Theatre and cinema are separate execution contexts; camera scale and audience relationship must be explicit.",
+    "A profile never overrides canonical character, story or continuity constraints."
+  ],
+  "profiles": [
+    {
+      "profile_id": "HPI-PROFILE-NATYADHARMI",
+      "version": "1.0.0",
+      "name": "Nāṭyadharmi",
+      "domain": "THEATRE",
+      "description": "Stylised theatrical convention; formalised representation and audience-facing legibility. Requires contextual review against primary sources.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-LOKADHARMI",
+      "version": "1.0.0",
+      "name": "Lokadharmi",
+      "domain": "THEATRE",
+      "description": "Naturalistic/representational convention as contrasted in classical dramaturgical discourse; avoid equating it simplistically with modern realism.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-STANISLAVSKI_INSPIRED",
+      "version": "1.0.0",
+      "name": "Stanislavski-inspired",
+      "domain": "BOTH",
+      "description": "Given circumstances, objectives, actions, units/beats and coherent imaginative circumstances; selected principles only.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-STRASBERG_INSPIRED",
+      "version": "1.0.0",
+      "name": "Strasberg-inspired",
+      "domain": "BOTH",
+      "description": "Selected relaxation, affective-memory and sensory work concepts; consent-aware, never require trauma disclosure or excavation.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-STELLA_ADLER_INSPIRED",
+      "version": "1.0.0",
+      "name": "Stella Adler-inspired",
+      "domain": "BOTH",
+      "description": "Imagination, circumstances, research and the world beyond the actor's autobiography; selected principles only.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-MEISNER_INSPIRED",
+      "version": "1.0.0",
+      "name": "Meisner-inspired",
+      "domain": "BOTH",
+      "description": "Attention to partner, truthful response and repetition-derived listening; avoid mechanical repetition.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-UTA_HAGEN_INSPIRED",
+      "version": "1.0.0",
+      "name": "Uta Hagen-inspired",
+      "domain": "BOTH",
+      "description": "Specificity, substitution/transference where appropriate, physical destination and practical circumstances; selected principles only.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-BRECHTIAN",
+      "version": "1.0.0",
+      "name": "Brechtian",
+      "domain": "THEATRE",
+      "description": "Demonstrative acting, Gestus and critical audience distance; avoid treating alienation as mere emotional coldness.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-SCREEN_NATURALISM",
+      "version": "1.0.0",
+      "name": "Contemporary screen naturalism",
+      "domain": "CINEMA",
+      "description": "Behaviour calibrated to lens distance, shot scale, editing continuity and restrained readable detail.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-CLASSICAL_STAGE",
+      "version": "1.0.0",
+      "name": "Classical stage",
+      "domain": "THEATRE",
+      "description": "Projection, formal vocal/physical clarity and spatial legibility calibrated to venue and convention.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-STYLIZED_PERFORMANCE",
+      "version": "1.0.0",
+      "name": "Stylised performance",
+      "domain": "BOTH",
+      "description": "Heightened rhythm, gesture and vocal form governed by an explicit production grammar.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    },
+    {
+      "profile_id": "HPI-PROFILE-HYBRID_DIRECTOR",
+      "version": "1.0.0",
+      "name": "Hybrid director profile",
+      "domain": "BOTH",
+      "description": "Must list component profiles, selected principles, conflicts and rationale before use.",
+      "status": "FOUNDATION",
+      "source_ids": [],
+      "review_required": true
+    }
+  ]
+}
